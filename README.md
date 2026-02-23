@@ -1,0 +1,1 @@
+Simple tool that requires you to put in your timezone, then a target timezone, followed by the time you are trying to convert (e.g. 14:50). The console will then display what the time would be in your chosen target timezone
